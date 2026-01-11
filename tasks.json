@@ -1,11 +1,155 @@
 {
   "tasks": [
     {
+      "id": 1,
+      "title": "Buy groceries",
+      "description": "Milk, Bread, Eggs",
+      "completed": true,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-10T17:23:45.392311",
+      "due_date": null,
+      "is_recurring": true,
+      "recurrence_rule": {
+        "type": "weekly",
+        "interval": 1,
+        "next_occurrence": null,
+        "ends_on": null
+      },
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
       "id": 2,
-      "title": "2026 Resolution",
-      "description": "Work hard to acheived my goal",
+      "title": "Girls Dayout",
+      "description": "Amusement Park, Rides, Lunch, Taking a lots of selfies",
       "completed": false,
-      "created_at": "2026-01-04T13:37:04.438242"
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-10T17:24:32.349499",
+      "due_date": null,
+      "is_recurring": false,
+      "recurrence_rule": null,
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 4,
+      "title": "2026 Resolution",
+      "description": "Work hard to acheived my all goals and work on my health",
+      "completed": true,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-10T17:25:36.512805",
+      "due_date": null,
+      "is_recurring": false,
+      "recurrence_rule": null,
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 5,
+      "title": "Eating Fruits",
+      "description": "Orange, Mango, Guava",
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-10T21:42:38.522065",
+      "due_date": null,
+      "is_recurring": false,
+      "recurrence_rule": null,
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 10,
+      "title": "Recurring task",
+      "description": "Test recurring task",
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-11T11:16:05.978035",
+      "due_date": "2026-01-12T11:16:00",
+      "is_recurring": true,
+      "recurrence_rule": {
+        "type": "daily",
+        "interval": 1,
+        "next_occurrence": null,
+        "ends_on": null
+      },
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 11,
+      "title": "Recurring task",
+      "description": "Test description",
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-11T11:16:06.016228",
+      "due_date": null,
+      "is_recurring": true,
+      "recurrence_rule": {
+        "type": "daily",
+        "interval": 1,
+        "next_occurrence": null,
+        "ends_on": null
+      },
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 12,
+      "title": "Non-recurring task",
+      "description": "Test description",
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-11T11:16:06.031350",
+      "due_date": null,
+      "is_recurring": false,
+      "recurrence_rule": null,
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 19,
+      "title": "Buy groceries",
+      "description": "Milk, Bread, Eggs",
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-01-11T11:16:06.135868",
+      "due_date": "2026-01-18T11:16:06.135817",
+      "is_recurring": true,
+      "recurrence_rule": {
+        "type": "weekly",
+        "interval": 1,
+        "next_occurrence": null,
+        "ends_on": null
+      },
+      "reminder_enabled": false,
+      "reminder_time": null
+    },
+    {
+      "id": 43,
+      "title": "Daily Meeting",
+      "description": "Team standup meeting",
+      "completed": false,
+      "priority": "high",
+      "tags": [],
+      "created_at": "2026-01-11T13:06:20.399970",
+      "due_date": "2026-02-12T09:00:00",
+      "is_recurring": true,
+      "recurrence_rule": {
+        "type": "daily",
+        "interval": 1,
+        "next_occurrence": null,
+        "ends_on": null
+      },
+      "reminder_enabled": false,
+      "reminder_time": null
     }
   ]
 }
